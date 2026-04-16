@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Royal Dainties Decorations — Elite Nigerian Event Planner & Decorator. Creating unforgettable experiences, one event at a time." />
+  <title>Royal Dainties Decorations | Event Planner & Decorator</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="images/RD.png" />
+</head>
+<body class="loading">
+
+<!-- Custom Cursor -->
+<div id="cursor" aria-hidden="true"></div>
+<div id="cursor-trail" aria-hidden="true"></div>
+
+<!-- Splash Screen -->
+<div id="splash" role="status" aria-label="Loading Royal Dainties">
+  <canvas id="splash-particles"></canvas>
+  <img id="splash-logo" src="images/RD.png" alt="Royal Dainties Crown Emblem" />
+  <p id="splash-text">Royal Dainties Decorations</p>
+</div>
+
+<!-- Navigation -->
+<header>
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Royal Dainties Home">
+        <img src="images/logo.jpg" alt="Royal Dainties Logo" />
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Drawer -->
+<div id="nav-drawer" role="dialog" aria-label="Navigation menu" aria-hidden="true">
+  <nav class="drawer-links" aria-label="Drawer navigation">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#process">Process</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+<div id="drawer-overlay" aria-hidden="true"></div>
+
+<main>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" aria-label="Hero">
+    <video id="hero-video" autoplay muted loop playsinline aria-hidden="true">
+      <source src="images/ROYAL COLONADE.mp4" type="video/mp4" />
+    </video>
+    <div id="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <img class="hero-logo" src="images/RD.png" alt="Royal Dainties Crown" />
+      <h1 class="hero-title">Royal Dainties Decorations</h1>
+      <p class="hero-subtitle">Event Planner &amp; Decorator</p>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <p class="hero-tagline">"Creating unforgettable experiences, one event at a time."</p>
+      <a href="#contact" class="hero-cta" role="button">
+        <span class="hero-cta-shimmer" aria-hidden="true"></span>
+        Let's Create Your Event
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT US ═══ -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-text-side anim-fade-left">
+          <span class="section-label">Est. 2000</span>
+          <h2 id="about-heading" class="section-heading">About Us</h2>
+          <p>I've always had a deep passion for organizing and planning, and I believe that every special event deserves to be stunning. With this philosophy in mind, I founded Royal Dainties Events Management &amp; Decorations in 2000, and have since gained numerous valuable connections with industry-leading experts and vendors. I'll work day and night to guarantee that your next event will be filled with unforgettable moments.</p>
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-num" data-target="25">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="500">0</span>
+              <span class="stat-label">Events Planned</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="100">0</span>
+              <span class="stat-label">% Satisfaction</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image-side anim-fade-right">
+          <img src="images/373A9395.JPG.jpeg" alt="Elegant event space decorated by Royal Dainties" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ME ═══ -->
+  <section id="about-me" aria-labelledby="about-me-heading">
+    <div class="section-container">
+      <div class="about-me-grid">
+        <div class="founder-image-wrap anim-scale">
+          <img src="images/ceo.jpg" alt="Omolara Adesanya, Founder of Royal Dainties Decorations" loading="lazy" />
+        </div>
+        <div class="about-me-text anim-fade-right">
+          <span class="section-label">The Founder</span>
+          <h2 id="about-me-heading" class="section-heading">About Me</h2>
+          <div class="gold-line"></div>
+          <h3>Hi, I'm Omolara Adesanya.</h3>
+          <p>Being able to create an event that is truly yours, and has all the elements you care about, is why I started doing what I do. From a young age, I dreamed of bringing to life the best celebration for each occasion, from birthday parties to family events. This passion has evolved into what I have become today—a devoted event producer who can't wait to perfect your special day.</p>
+          <p>If you'll ask my clients, they'll tell you that I put my heart and soul into every event I plan like it was my own. With my knowledge and expertise at your disposal, you can sit back, relax and soak in the excitement until the big day arrives!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="section-container">
+      <div class="services-header anim-fade-up">
+        <span class="section-label">What We Offer</span>
+        <h2 id="services-heading" class="section-heading light">Services Offered</h2>
+      </div>
+    </div>
+    <div class="services-grid" role="list">
+      <article class="service-card anim-scale" role="listitem" style="transition-delay:0.1s">
+        <img src="images/Weddings Royal Dainties.png" alt="Wedding ceremony decoration with floral arch" loading="lazy" />
+        <div class="service-card-overlay" aria-hidden="true"></div>
+        <span class="service-card-num" aria-hidden="true">01</span>
+        <div class="service-card-content">
+          <span class="service-icon" aria-hidden="true">💍</span>
+          <h3>Weddings &amp; Engagements</h3>
+          <p>Full planning, coordination, and styling for your perfect day.</p>
+        </div>
+      </article>
+      <article class="service-card anim-scale" role="listitem" style="transition-delay:0.2s">
+        <img src="images/coporate.png" alt="Corporate event setup" loading="lazy" />
+        <div class="service-card-overlay" aria-hidden="true"></div>
+        <span class="service-card-num" aria-hidden="true">02</span>
+        <div class="service-card-content">
+          <span class="service-icon" aria-hidden="true">🏢</span>
+          <h3>Corporate Events</h3>
+          <p>Conferences, product launches, and company parties.</p>
+        </div>
+      </article>
+      <article class="service-card anim-scale" role="listitem" style="transition-delay:0.3s">
+        <img src="images/birthday.png" alt="Birthday celebration decoration" loading="lazy" />
+        <div class="service-card-overlay" aria-hidden="true"></div>
+        <span class="service-card-num" aria-hidden="true">03</span>
+        <div class="service-card-content">
+          <span class="service-icon" aria-hidden="true">🎂</span>
+          <h3>Social Celebrations</h3>
+          <p>Birthdays, anniversaries, baby showers, and more.</p>
+        </div>
+      </article>
+      <article class="service-card anim-scale" role="listitem" style="transition-delay:0.4s">
+        <img src="images/Services Royal Dainties_2.png" alt="Event styling and venue decoration" loading="lazy" />
+        <div class="service-card-overlay" aria-hidden="true"></div>
+        <span class="service-card-num" aria-hidden="true">04</span>
+        <div class="service-card-content">
+          <span class="service-icon" aria-hidden="true">🎨</span>
+          <h3>Event Styling</h3>
+          <p>Decor concepts, color palettes, and venue layout.</p>
+        </div>
+      </article>
+      <article class="service-card anim-scale" role="listitem" style="transition-delay:0.5s">
+        <img src="images/Event Management Royal Dainties.png" alt="On-the-day event coordination" loading="lazy" />
+        <div class="service-card-overlay" aria-hidden="true"></div>
+        <span class="service-card-num" aria-hidden="true">05</span>
+        <div class="service-card-content">
+          <span class="service-icon" aria-hidden="true">📋</span>
+          <h3>On-the-Day Coordination</h3>
+          <p>Stress-free execution so you can truly enjoy your event.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ PHILOSOPHY ═══ -->
+  <section id="philosophy" aria-labelledby="philosophy-heading">
+    <div class="section-container">
+      <div class="philosophy-grid">
+        <div class="philosophy-text anim-fade-left">
+          <span class="philosophy-ornament" aria-hidden="true">"</span>
+          <blockquote class="philosophy-quote">
+            I believe every event should tell a story — <em>your</em> story.
+          </blockquote>
+          <span class="section-label" id="philosophy-heading">Event Planning Philosophy</span>
+          <p class="philosophy-body">My approach combines thoughtful design, seamless coordination, and personalized details to create experiences that feel effortless and meaningful.</p>
+        </div>
+        <div class="philosophy-images anim-fade-right">
+          <img src="images/Services Royal Dainties_3.png" alt="Elegantly decorated event venue" loading="lazy" />
+          <img src="images/Services Royal Dainties_4.png" alt="Luxurious table setting" loading="lazy" />
+          <img src="images/Services Royal Dainties_6.png" alt="Floral event decoration" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PORTFOLIO ═══ -->
+  <section id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="section-container">
+      <div class="portfolio-header anim-fade-up">
+        <span class="section-label">Our Work</span>
+        <h2 id="portfolio-heading" class="section-heading light">Portfolio / Work Samples</h2>
+        <p class="portfolio-subhead">Where Dreams Come to Life: Captivating Moments from Our Events Portfolio</p>
+      </div>
+
+      <div class="filter-tabs" role="group" aria-label="Filter gallery by category">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="weddings">Weddings</button>
+        <button class="filter-btn" data-filter="corporate">Corporate</button>
+        <button class="filter-btn" data-filter="social">Social Events</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery" role="list">
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/gallery-1.png" alt="Wedding venue with floral arch" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/gallery-2.png" alt="Elegant wedding reception" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/gallery-3.png" alt="Luxurious social event" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/gallery-4.png" alt="Wedding ceremony decor" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="corporate" role="listitem">
+          <img src="images/gallery-5.png" alt="Corporate event decoration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/gallery-6.png" alt="Celebration event styling" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/gallery-7.png" alt="Wedding table arrangement" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="corporate" role="listitem">
+          <img src="images/gallery-8.png" alt="Professional event setup" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/gallery-10.jpg" alt="Anniversary event decoration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Portfolio Royal Dainties.png" alt="Wedding portfolio showcase" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Portfolio Royal Dainties_2.jpg" alt="Royal Dainties wedding decor" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/Portfolio Royal Dainties_3.jpg" alt="Social event setup" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Portfolio Royal Dainties_4.jpg" alt="Bridal event decoration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="corporate" role="listitem">
+          <img src="images/Portfolio Royal Dainties_5.jpg" alt="Corporate celebration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/Portfolio Royal Dainties_6.jpg" alt="Luxury event styling" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Portfolio Royal Dainties_7.jpg" alt="Wedding venue styling" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/Portfolio Royal Dainties_8.jpg" alt="Special occasion decor" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="corporate" role="listitem">
+          <img src="images/Portfolio Royal Dainties_9.jpg" alt="Event management execution" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Portfolio Royal Dainties_11.jpg" alt="Elegant wedding setup" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/Portfolio Royal Dainties_12.png" alt="Anniversary celebration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Photgraphy and Videography Royal Dainties_2.jpg" alt="Wedding photography moment" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="social" role="listitem">
+          <img src="images/Venue Decoration Royal Dainties_6.png" alt="Venue decoration styling" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+        <div class="gallery-item anim-scale" data-category="weddings" role="listitem">
+          <img src="images/Venue Decoration Royal Dainties_8.png" alt="Luxurious venue decoration" loading="lazy" />
+          <div class="gallery-hover" aria-hidden="true"><div class="gallery-hover-icon">+</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" role="dialog" aria-label="Image viewer" aria-modal="true">
+    <img id="lightbox-img" src="" alt="Gallery image enlarged" />
+    <button id="lightbox-close" aria-label="Close lightbox">✕</button>
+    <button id="lightbox-prev" aria-label="Previous image">&#8592;</button>
+    <button id="lightbox-next" aria-label="Next image">&#8594;</button>
+  </div>
+
+  <!-- ═══ PROCESS ═══ -->
+  <section id="process" aria-labelledby="process-heading">
+    <div class="section-container">
+      <div class="process-header anim-fade-up">
+        <span class="section-label">How We Work</span>
+        <h2 id="process-heading" class="section-heading light">Work Process</h2>
+      </div>
+      <div class="process-track" role="list">
+        <div class="process-step anim-fade-up" style="transition-delay:0.1s" role="listitem">
+          <div class="process-step-num">
+            <span aria-hidden="true">1</span>
+            <span class="process-step-icon" aria-hidden="true">🤝</span>
+          </div>
+          <h3>Consultation &amp; Concept</h3>
+          <p>Understanding your vision, goals, and budget to lay the perfect foundation.</p>
+        </div>
+        <div class="process-step anim-fade-up" style="transition-delay:0.25s" role="listitem">
+          <div class="process-step-num">
+            <span aria-hidden="true">2</span>
+            <span class="process-step-icon" aria-hidden="true">🎨</span>
+          </div>
+          <h3>Planning &amp; Design</h3>
+          <p>Venue scouting, vendor selection, and creative styling brought to life.</p>
+        </div>
+        <div class="process-step anim-fade-up" style="transition-delay:0.4s" role="listitem">
+          <div class="process-step-num">
+            <span aria-hidden="true">3</span>
+            <span class="process-step-icon" aria-hidden="true">📋</span>
+          </div>
+          <h3>Coordination &amp; Execution</h3>
+          <p>Seamless management of every event detail on your big day.</p>
+        </div>
+        <div class="process-step anim-fade-up" style="transition-delay:0.55s" role="listitem">
+          <div class="process-step-num">
+            <span aria-hidden="true">4</span>
+            <span class="process-step-icon" aria-hidden="true">💌</span>
+          </div>
+          <h3>Post-Event Support</h3>
+          <p>Feedback, wrap-up, and gratitude follow-up after every event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PACKAGES ═══ -->
+  <section id="packages" aria-labelledby="packages-heading">
+    <div class="section-container">
+      <div class="packages-header anim-fade-up">
+        <span class="section-label">Investment</span>
+        <h2 id="packages-heading" class="section-heading">Packages / Rates</h2>
+      </div>
+      <p class="packages-subtext anim-fade-up">Flexible hourly or project-based rates available upon request.</p>
+      <div class="packages-grid">
+        <article class="package-card anim-scale" style="transition-delay:0.1s">
+          <h3 class="package-name">Classic Package</h3>
+          <div class="package-price">$$$</div>
+          <div class="package-divider"></div>
+          <p class="package-desc">Partial planning and coordination to ensure your event runs smoothly without the full commitment.</p>
+          <a href="#contact" class="package-cta">Get a Quote</a>
+        </article>
+        <article class="package-card featured anim-scale" style="transition-delay:0.2s">
+          <span class="package-badge">Most Popular</span>
+          <h3 class="package-name">Premium Package</h3>
+          <div class="package-price">$$$$</div>
+          <div class="package-divider"></div>
+          <p class="package-desc">Full-service planning and design — from concept to flawless execution, we handle every detail.</p>
+          <a href="#contact" class="package-cta">Get a Quote</a>
+        </article>
+        <article class="package-card anim-scale" style="transition-delay:0.3s">
+          <h3 class="package-name">Custom Package</h3>
+          <div class="package-price">TBD</div>
+          <div class="package-divider"></div>
+          <p class="package-desc">Tailored services built precisely around your unique event needs, vision, and budget.</p>
+          <a href="#contact" class="package-cta">Get a Quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="section-container">
+      <div class="testimonials-header anim-fade-up">
+        <span class="section-label">Kind Words</span>
+        <h2 id="testimonials-heading" class="section-heading">Client Testimonials</h2>
+      </div>
+
+      <div class="testimonials-slider" aria-label="Client testimonials carousel">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 1 of 3">
+            <div class="testimonial-inner">
+              <span class="testimonial-quote-mark" aria-hidden="true">"</span>
+              <p class="testimonial-text">Royal Dainties made our wedding day truly unforgettable. From the moment we met, they took the time to get to know us and our style. The result? A wedding that felt uniquely 'us.' The decor was nothing short of stunning. When we walked into the venue, it took our breath away. Every detail, every flower arrangement, every candle, perfectly reflected our personalities and the love we share. It was like a dream. Our guests were in awe, and we were on cloud nine. They crafted an atmosphere that radiated love and joy. We can't thank them enough for making our special day absolutely perfect.</p>
+              <div class="testimonial-author">
+                <img src="images/nigerian1.jpg" alt="Valerie Adegoke" loading="lazy" />
+                <div>
+                  <p class="testimonial-name">Valerie Adegoke</p>
+                  <p class="testimonial-role">Wedding Client</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 3">
+            <div class="testimonial-inner">
+              <span class="testimonial-quote-mark" aria-hidden="true">"</span>
+              <p class="testimonial-text">Working with Royal Dainties was the best decision I made for my 50th birthday. Omolara listened to every detail of my vision and transformed the venue into something beyond what I could have imagined. The gold and floral décor was breathtaking, the coordination was flawless, and my guests couldn't stop talking about how magical it all felt. She truly pours her heart into every event.</p>
+              <div class="testimonial-author">
+                <img src="images/kay.jpg" alt="Kayode A." loading="lazy" />
+                <div>
+                  <p class="testimonial-name">Kayode A.</p>
+                  <p class="testimonial-role">Birthday Celebration Client</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 3">
+            <div class="testimonial-inner">
+              <span class="testimonial-quote-mark" aria-hidden="true">"</span>
+              <p class="testimonial-text">We hired Royal Dainties for our corporate annual dinner and they exceeded every expectation. The professionalism, creativity, and attention to detail were second to none. Our team and clients were thoroughly impressed. The decor elevated the entire event to a world-class standard. I would recommend Omolara and her team to anyone seeking truly exceptional event planning in Nigeria.</p>
+              <div class="testimonial-author">
+                <img src="images/nonye.jpg" alt="Nonye O." loading="lazy" />
+                <div>
+                  <p class="testimonial-name">Nonye O.</p>
+                  <p class="testimonial-role">Corporate Events Client</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="slider-controls" aria-label="Testimonial navigation">
+        <button class="slider-btn" id="slider-prev" aria-label="Previous testimonial">&#8592;</button>
+        <div class="slider-dots" role="tablist" aria-label="Testimonial indicators">
+          <button class="slider-dot active" role="tab" aria-selected="true" aria-label="Testimonial 1"></button>
+          <button class="slider-dot" role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+          <button class="slider-dot" role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+        </div>
+        <button class="slider-btn" id="slider-next" aria-label="Next testimonial">&#8594;</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ WHY CHOOSE US ═══ -->
+  <section id="why" aria-labelledby="why-heading">
+    <div class="why-grid">
+      <div class="why-text-side">
+        <span class="section-label">Our Promise</span>
+        <h2 id="why-heading" class="section-heading white">Why Choose Us</h2>
+        <ul class="why-list" aria-label="Reasons to choose Royal Dainties">
+          <li class="why-item">
+            <div class="why-check" aria-hidden="true">✦</div>
+            <div class="why-item-text">
+              <strong>Personalized &amp; Stress-Free Planning</strong>
+              We take every detail off your plate so you can savour every moment.
+            </div>
+          </li>
+          <li class="why-item" style="transition-delay:0.15s">
+            <div class="why-check" aria-hidden="true">✦</div>
+            <div class="why-item-text">
+              <strong>Strong Vendor Relationships</strong>
+              Decades of partnerships with Nigeria's finest vendors and suppliers.
+            </div>
+          </li>
+          <li class="why-item" style="transition-delay:0.3s">
+            <div class="why-check" aria-hidden="true">✦</div>
+            <div class="why-item-text">
+              <strong>Transparent Communication &amp; Budgeting</strong>
+              No surprises — clear timelines, honest pricing, open dialogue.
+            </div>
+          </li>
+          <li class="why-item" style="transition-delay:0.45s">
+            <div class="why-check" aria-hidden="true">✦</div>
+            <div class="why-item-text">
+              <strong>Passionate About Creativity &amp; Execution</strong>
+              We pour genuine love into every concept, every flower, every candle.
+            </div>
+          </li>
+          <li class="why-item" style="transition-delay:0.6s">
+            <div class="why-check" aria-hidden="true">✦</div>
+            <div class="why-item-text">
+              <strong>Turning Your Vision Into a Seamless Celebration</strong>
+              From dream to reality — every event is a masterpiece.
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="why-image-side" aria-hidden="true">
+        <img src="images/Event Management Royal Dainties_3.png" alt="Luxuriously decorated event venue" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="section-container contact-inner">
+      <div class="contact-grid">
+        <div class="contact-info-side anim-fade-left">
+          <span class="section-label">Reach Out</span>
+          <h2 id="contact-heading" class="section-heading white">Let's Create Your Next Event</h2>
+          <p class="contact-sub">Transforming spaces into extraordinary experiences...</p>
+          <address class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">✉</div>
+              <a href="mailto:hello@royaldaintiesdecoration.com" aria-label="Email Royal Dainties">hello@royaldaintiesdecoration.com</a>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">☎</div>
+              <a href="tel:+2348033013099" aria-label="Call Royal Dainties">+234 803 301 3099</a>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">⊕</div>
+              <a href="http://www.royaldaintiesdecoration.com" target="_blank" rel="noopener noreferrer" aria-label="Royal Dainties website">www.royaldaintiesdecoration.com</a>
+            </div>
+          </address>
+        </div>
+
+        <div class="anim-fade-right">
+          <form class="contact-form" id="contact-form" novalidate aria-label="Event inquiry form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+234 xxx xxx xxxx" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="event-type">Event Type</label>
+                <select id="event-type" name="event-type" required>
+                  <option value="" disabled selected>Select event type</option>
+                  <option value="wedding">Wedding</option>
+                  <option value="corporate">Corporate</option>
+                  <option value="birthday">Birthday</option>
+                  <option value="anniversary">Anniversary</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="event-date">Event Date</label>
+              <input type="date" id="event-date" name="event-date" />
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Us About Your Event</label>
+              <textarea id="message" name="message" placeholder="Share your vision, ideas, and any special requests..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="form-submit" aria-label="Send inquiry">
+              <span class="shimmer" aria-hidden="true"></span>
+              Send Inquiry
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12M8 1l5 4-5 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <img class="footer-logo" src="images/RD.png" alt="Royal Dainties Crown Logo" loading="lazy" />
+    <p class="footer-tagline">"Creating unforgettable experiences, one event at a time."</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="footer-socials" aria-label="Social media links">
+      <a href="#" class="social-link" aria-label="Royal Dainties on Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+      </a>
+      <a href="#" class="social-link" aria-label="Royal Dainties on Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a href="https://wa.me/2348033013099" class="social-link" aria-label="Contact Royal Dainties on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+      </a>
+    </div>
+    <div class="footer-divider"></div>
+    <p class="footer-copy">&copy; 2025 Royal Dainties Decorations. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
