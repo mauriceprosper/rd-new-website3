@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Royal Dainties Decorations</title>
+<meta name="description" content="Let's create your next event. Get in touch with Royal Dainties Decorations.">
+<meta property="og:title" content="Contact | Royal Dainties Decorations">
+<meta property="og:description" content="Let's create your next event. Get in touch with Royal Dainties Decorations.">
+<meta property="og:image" content="images/hall-overview.jpg">
+<meta name="theme-color" content="#1d0e19">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="preloader"><div class="preloader__inner"><i class="fa-solid fa-crown"></i><span>Royal Dainties</span><div class="preloader__bar"></div></div></div>
+<div class="progress"></div>
+<div class="cursor-dot"></div><div class="cursor-ring"></div>
+
+<header class="nav">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="Royal Dainties home">
+      <span class="brand__mark"><i class="fa-solid fa-crown"></i></span>
+      <span class="brand__text"><strong>Royal Dainties</strong><small>Decorations</small></span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--gold nav__cta" data-magnetic>Plan an Event <i class="fa-solid fa-arrow-right"></i></a>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="page-hero__bg" data-parallax=".25" style="background-image:url('images/bride-aisle.jpg')"></div>
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span>Contact</span></div>
+    <h1><span class="line"><span>Let's create</span></span><span class="line"><span>your <em>next event</em></span></span></h1>
+    <p>Transforming spaces into extraordinary experiences. Tell us what you are planning.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow" data-reveal="up">Get in touch</span>
+      <h2 class="h-display" data-reveal="up" style="--d:.1s">We'd love to hear <em>your story</em></h2>
+      <p class="lead" data-reveal="up" style="--d:.2s; margin-bottom:36px">Every great celebration begins with a conversation. Reach us directly or send the form and we'll be in touch.</p>
+      <div data-stagger>
+        <a class="info-card" href="mailto:hello@royaldaintiesdecoration.com" data-reveal="left"><span class="info-card__icon"><i class="fa-solid fa-envelope"></i></span><span><small>Email us</small><strong>hello@royaldaintiesdecoration.com</strong></span></a>
+        <a class="info-card" href="tel:+2348033013099" data-reveal="left"><span class="info-card__icon"><i class="fa-solid fa-phone"></i></span><span><small>Call us</small><strong>+234 803 301 3099</strong></span></a>
+        <a class="info-card" href="https://wa.me/2348033013099" target="_blank" rel="noopener" data-reveal="left"><span class="info-card__icon"><i class="fa-brands fa-whatsapp"></i></span><span><small>WhatsApp</small><strong>Chat with us instantly</strong></span></a>
+        <a class="info-card" href="https://www.royaldaintiesdecoration.com" data-reveal="left"><span class="info-card__icon"><i class="fa-solid fa-globe"></i></span><span><small>Website</small><strong>www.royaldaintiesdecoration.com</strong></span></a>
+      </div>
+    </div>
+    <form class="form" id="enquiry" data-reveal="right">
+      <h3>Plan your event</h3>
+      <p>Share a few details and we'll start dreaming with you.</p>
+      <div class="form__row">
+        <div class="field"><input type="text" name="name" id="f-name" placeholder=" " required><label for="f-name">Your name</label></div>
+        <div class="field"><input type="email" name="email" id="f-email" placeholder=" " required><label for="f-email">Email address</label></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><input type="tel" name="phone" id="f-phone" placeholder=" "><label for="f-phone">Phone number</label></div>
+        <div class="field">
+          <select name="type" id="f-type">
+            <option value=""></option>
+            <option>Wedding / Engagement</option><option>Corporate Event</option><option>Birthday</option><option>Anniversary / Reunion</option><option>Baby Shower</option><option>Event Styling only</option><option>Other</option>
+          </select>
+          <label for="f-type">Event type</label><i class="fa-solid fa-chevron-down chev"></i>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field"><input type="text" name="date" id="f-date" placeholder=" " onfocus="this.type='date'"><label for="f-date">Event date</label></div>
+        <div class="field"><input type="number" min="1" name="guests" id="f-guests" placeholder=" "><label for="f-guests">Estimated guests</label></div>
+      </div>
+      <div class="field"><textarea name="message" id="f-msg" placeholder=" " required></textarea><label for="f-msg">Tell us about your vision</label></div>
+      <button type="submit" class="btn btn--gold" data-magnetic>Send enquiry <i class="fa-solid fa-paper-plane"></i></button>
+      <div class="form__note" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="section section--cream2">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow" data-reveal="up">Good to know</span>
+      <h2 class="h-display" data-reveal="up" style="--d:.1s">Questions, <em>answered</em></h2>
+    </div>
+    <div class="faq" data-reveal="up">
+      <div class="faq__item"><button class="faq__q">What kinds of events do you plan? <i class="fa-solid fa-plus"></i></button><div class="faq__a"><p>Weddings and engagements, corporate events such as conferences, product launches and company parties, and social celebrations including birthdays, anniversaries, reunions and baby showers. We also offer event styling and on-the-day coordination on their own.</p></div></div>
+      <div class="faq__item"><button class="faq__q">How does your process work? <i class="fa-solid fa-plus"></i></button><div class="faq__a"><p>We begin with a consultation to understand your vision, goals and budget, then move into planning and design, coordination and execution, and finally post-event support with feedback and a gratitude follow-up.</p></div></div>
+      <div class="faq__item"><button class="faq__q">How are your services priced? <i class="fa-solid fa-plus"></i></button><div class="faq__a"><p>We offer a Classic package for partial planning and coordination, a Premium package for full-service planning and design, and Custom packages tailored to your needs and budget. Flexible hourly or project-based rates are available on request.</p></div></div>
+      <div class="faq__item"><button class="faq__q">Can you work with my budget? <i class="fa-solid fa-plus"></i></button><div class="faq__a"><p>Yes. Transparent communication and budgeting are at the heart of how we work, and our strong vendor relationships help us get the most from every naira.</p></div></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__big">Royal Dainties</div>
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="images/logo.jpg" alt="Royal Dainties logo">
+        <p>Event planning and decoration since 2000. Transforming spaces into extraordinary experiences, one event at a time.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/2348033013099" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="mailto:hello@royaldaintiesdecoration.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div>
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Services</h6>
+        <ul>
+          <li><a href="services.html">Weddings &amp; Engagements</a></li>
+          <li><a href="services.html">Corporate Events</a></li>
+          <li><a href="services.html">Social Celebrations</a></li>
+          <li><a href="services.html">Event Styling</a></li>
+          <li><a href="services.html">On-the-Day Coordination</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Get in touch</h6>
+        <ul>
+          <li><a href="mailto:hello@royaldaintiesdecoration.com"><i class="fa-solid fa-envelope"></i> hello@royaldaintiesdecoration.com</a></li>
+          <li><a href="tel:+2348033013099"><i class="fa-solid fa-phone"></i> +234 803 301 3099</a></li>
+          <li><a href="https://www.royaldaintiesdecoration.com"><i class="fa-solid fa-globe"></i> royaldaintiesdecoration.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year></span> Royal Dainties Events Management &amp; Decorations. All rights reserved.</span>
+      <span>Crafted with <i class="fa-solid fa-heart" style="color:var(--gold)"></i> for unforgettable moments</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/2348033013099" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lb-btn lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <div class="lightbox__stage"></div>
+  <button class="lb-btn lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="lightbox__cap"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
